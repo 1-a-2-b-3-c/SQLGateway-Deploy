@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 2rem;
+    background: #f3f6f7;
+    color: #183238;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    margin: 0 0 1.5rem;
+    color: #e57373;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 700;
+}
+
+textarea {
+    display: block;
+    width: min(100%, 80rem);
+    min-height: 12rem;
+    padding: 0.65rem;
+    font: inherit;
+    resize: vertical;
+}
+
+input[type="submit"] {
+    margin-top: 0.75rem;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #183238;
+    padding: 0.5rem;
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+}
